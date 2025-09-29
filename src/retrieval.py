@@ -1,8 +1,8 @@
 import json
 import numpy as np
 from rank_bm25 import BM25Okapi
-from src.embedding_utils import get_embedding
-from src.preprocessing import clean_text
+from embedding_utils import get_embedding
+from preprocessing import clean_text
 
 class HybridRetriever:
     def __init__(self, job_file: str, alpha: float = 0.5):
